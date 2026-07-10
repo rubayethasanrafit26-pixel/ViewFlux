@@ -1,0 +1,6 @@
+{
+  "name": "ViewFlux",
+  "description": "A premium, feature-rich modern video-sharing platform with original design and AI capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
